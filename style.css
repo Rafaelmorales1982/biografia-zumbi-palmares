@@ -1,0 +1,58 @@
+/* style.css */
+
+/* ===== Estilo geral da página ===== */
+body {
+    font-family: Arial, sans-serif; /* Define a fonte padrão da página */
+    background-color: #f0f0f0; /* Cor de fundo cinza claro */
+    color: #333; /* Cor do texto em cinza escuro */
+    margin: 20px; /* Espaçamento externo em volta do conteúdo */
+    line-height: 1.6; /* Espaçamento entre linhas para melhor leitura */
+}
+
+/* ===== Título principal ===== */
+h1 {
+    color: green; /* Cor do título em verde */
+    text-align: center; /* Centraliza o título */
+    margin-top: 10px; /* Espaço acima do título */
+}
+
+/* ===== Subtítulos ===== */
+h2 {
+    color: green; /* Cor do subtítulo em verde */
+    border-bottom: 2px solid green; /* Linha verde abaixo do subtítulo */
+    padding-bottom: 5px; /* Espaço interno abaixo do texto */
+}
+
+/* ===== Parágrafos ===== */
+p {
+    background-color: #e0e0e0; /* Fundo cinza suave para destacar o texto */
+    padding: 10px; /* Espaçamento interno do parágrafo */
+    border-left: 5px solid green; /* Barra lateral verde à esquerda do parágrafo */
+    border-radius: 5px; /* Bordas levemente arredondadas */
+}
+
+/* ===== Imagem ===== */
+img {
+    display: block; /* Faz a imagem se comportar como bloco */
+    margin: 0 auto; /* Centraliza a imagem */
+    border: 3px solid green; /* Borda verde em volta da imagem */
+    border-radius: 10px; /* Bordas arredondadas da imagem */
+}
+
+/* ===== Vídeo (iframe do YouTube) ===== */
+iframe {
+    display: block; /* Faz o vídeo se comportar como bloco */
+    margin: 20px auto; /* Centraliza o vídeo com margem em cima e embaixo */
+    border: 3px solid green; /* Borda verde em volta do vídeo */
+    border-radius: 10px; /* Bordas arredondadas no vídeo */
+}
+
+/* ===== Rodapé ===== */
+footer {
+    text-align: center; /* Centraliza o texto do rodapé */
+    margin-top: 30px; /* Espaçamento acima do rodapé */
+    padding: 10px; /* Espaçamento interno do rodapé */
+    background-color: #333; /* Fundo cinza escuro */
+    color: green; /* Texto em verde */
+    border-radius: 5px; /* Bordas arredondadas */
+}
